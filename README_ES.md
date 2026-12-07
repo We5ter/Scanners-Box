@@ -210,6 +210,10 @@
 
 > ![](https://img.shields.io/badge/MainLanguage-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/cloudflare/security-audit-skill?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/cloudflare/security-audit-skill.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/cloudflare/security-audit-skill?style=for-the-badge)
 
+- https://github.com/google/mantis - **Toolkit modular y agnóstico de stack de Google para agentes de programación de IA — 19 habilidades bajo demanda que cubren modelado de amenazas, investigación, revisión, reproducción, parcheo y reporte, un harness de referencia ADK que ejecuta el método como pipeline y acumula hallazgos en una base de conocimiento, más una GitHub Action que escanea pull requests (la documentación advierte que aún no está verificada de extremo a extremo); degrada a análisis solo estático cuando no hay sandbox disponible**
+
+> ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge)
+
 ### Kits de seguridad para flujos de trabajo de agentes
 *Herramientas unificadas que equipan a los agentes para el trabajo de seguridad profesional.*
 

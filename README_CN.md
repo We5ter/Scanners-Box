@@ -218,6 +218,10 @@
 
 > ![](https://img.shields.io/badge/主语言-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/cloudflare/security-audit-skill?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/cloudflare/security-audit-skill.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/cloudflare/security-audit-skill?style=for-the-badge&label=开源协议)
 
+- https://github.com/google/mantis - **Google 出品的模块化、技术栈无关的安全工具包——19 个可按需加载的 Agent 技能覆盖威胁建模、情报研究、审查、复现、打补丁与报告全流程，附 ADK 参考实现将整套方法编排为流水线并把发现沉淀进知识库，另带在 PR 上运行的 GitHub Action（官方标注尚未端到端验证），无容器/虚拟机时自动降级为纯静态分析**
+
+> ![](https://img.shields.io/badge/主语言-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge&label=开源协议)
+
 
 ### 面向 Agentic 工作流的安全工具集
 *为 Agent 配备专业安全能力的一体化工具。*

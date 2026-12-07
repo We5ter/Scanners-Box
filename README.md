@@ -219,6 +219,10 @@ English | [简体中文](./README_CN.md) | [Español](./README_ES.md)
 
 > ![](https://img.shields.io/badge/MainLanguage-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/cloudflare/security-audit-skill?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/cloudflare/security-audit-skill.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/cloudflare/security-audit-skill?style=for-the-badge)
 
+- https://github.com/google/mantis - **Google's modular, stack-agnostic toolkit for AI coding agents — 19 on-demand skills covering threat modeling, research, review, reproduction, patching and reporting, an ADK reference harness that runs the method as a pipeline and accumulates findings in a knowledge DB, plus a GitHub Action that scans pull requests (self-described as not yet verified end-to-end); falls back to static-only analysis when no sandbox is available**
+
+> ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge)
+
 
 ### Security Toolkits for Agentic Workflows
 *Unified tooling that equips agents for professional security work.*
