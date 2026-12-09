@@ -9,7 +9,6 @@ English | [简体中文](./README_CN.md) | [Español](./README_ES.md)
   <img src="./badges/license.svg" alt="license">
  <img src="./badges/scanners-count.svg" alt="scanners">
  <a href="https://we5ter.github.io/ai-tools/"><img src="./badges/daily-ai-picks.svg" alt="Daily AI Tool Picks"></a>
- <a href="https://github.com/We5ter/ScanCodex"><img src="./badges/scancodex.svg" alt="ScanCodex MCP Server"></a>
  <a href="https://twitter.com/intent/tweet?text=Wow:&url=https%3A%2F%2Fgithub.com%2FWe5ter%2FScanners-Box"><img src="./badges/x-share.svg" alt="Share on X"></a>
  </p>
 
@@ -222,6 +221,10 @@ English | [简体中文](./README_CN.md) | [Español](./README_ES.md)
 - https://github.com/google/mantis - **Google's modular, stack-agnostic toolkit for AI coding agents — 19 on-demand skills covering threat modeling, research, review, reproduction, patching and reporting, an ADK reference harness that runs the method as a pipeline and accumulates findings in a knowledge DB, plus a GitHub Action that scans pull requests (self-described as not yet verified end-to-end); falls back to static-only analysis when no sandbox is available**
 
 > ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge)
+
+- https://github.com/s7safe/android-h1 - **Mobile security bug-hunting knowledge base for AI agents — built from public HackerOne reports, with each case split into hunting technique, technical detail and vulnerable code pattern; covers Android business-logic flaws (2FA bypass, privilege escalation), exposed components, storage and API issues, plus iOS URL scheme, Deep Link CSRF, WebView and data-protection bugs; Markdown only, no scripts or tools; the author notes that some cases were reconstructed by AI from titles, blogs and non-English sources rather than the original report**
+
+> ![](https://img.shields.io/badge/MainLanguage-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/s7safe/android-h1?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/s7safe/android-h1.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/s7safe/android-h1?style=for-the-badge)
 
 
 ### Security Toolkits for Agentic Workflows

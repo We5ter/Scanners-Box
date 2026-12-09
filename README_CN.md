@@ -9,7 +9,6 @@
   <img src="./badges/license.svg" alt="license">
  <img src="./badges/scanners-count.svg" alt="scanners">
  <a href="https://we5ter.github.io/ai-tools/"><img src="./badges/daily-ai-picks.svg" alt="每日 AI 工具推荐"></a>
- <a href="https://github.com/We5ter/ScanCodex"><img src="./badges/scancodex.svg" alt="ScanCodex MCP Server"></a>
 </p>
 
 ## 简介
@@ -221,6 +220,10 @@
 - https://github.com/google/mantis - **Google 出品的模块化、技术栈无关的安全工具包——19 个可按需加载的 Agent 技能覆盖威胁建模、情报研究、审查、复现、打补丁与报告全流程，附 ADK 参考实现将整套方法编排为流水线并把发现沉淀进知识库，另带在 PR 上运行的 GitHub Action（官方标注尚未端到端验证），无容器/虚拟机时自动降级为纯静态分析**
 
 > ![](https://img.shields.io/badge/主语言-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge&label=开源协议)
+
+- https://github.com/s7safe/android-h1 - **面向 AI 智能体的移动安全漏洞挖掘知识库——基于 HackerOne 公开报告，每个案例拆分为挖掘手法、技术细节和易出现漏洞的代码模式三部分；覆盖 Android 业务逻辑缺陷（2FA 绕过、权限绕过）、组件暴露、数据存储与 API 接口问题，以及 iOS 的 URL Scheme、Deep Link CSRF、WebView 信息泄露和数据保护问题；纯 Markdown，无需脚本或工具；作者注明部分案例的测试过程由 AI 根据标题、博客及多语种资料推测还原，并非出自原始报告**
+
+> ![](https://img.shields.io/badge/主语言-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/s7safe/android-h1?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/s7safe/android-h1.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/s7safe/android-h1?style=for-the-badge&label=开源协议)
 
 
 ### 面向 Agentic 工作流的安全工具集

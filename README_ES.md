@@ -9,7 +9,6 @@
   <img src="./badges/license.svg" alt="license">
  <img src="./badges/scanners-count.svg" alt="scanners">
  <a href="https://we5ter.github.io/ai-tools/"><img src="./badges/daily-ai-picks.svg" alt="Daily AI Tool Picks"></a>
- <a href="https://github.com/We5ter/ScanCodex"><img src="./badges/scancodex.svg" alt="ScanCodex MCP Server"></a>
  </p>
 
 ## Introducción
@@ -213,6 +212,10 @@
 - https://github.com/google/mantis - **Toolkit modular y agnóstico de stack de Google para agentes de programación de IA — 19 habilidades bajo demanda que cubren modelado de amenazas, investigación, revisión, reproducción, parcheo y reporte, un harness de referencia ADK que ejecuta el método como pipeline y acumula hallazgos en una base de conocimiento, más una GitHub Action que escanea pull requests (la documentación advierte que aún no está verificada de extremo a extremo); degrada a análisis solo estático cuando no hay sandbox disponible**
 
 > ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/google/mantis?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/google/mantis.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/google/mantis?style=for-the-badge)
+
+- https://github.com/s7safe/android-h1 - **Base de conocimiento de caza de bugs de seguridad móvil para agentes de IA — construida a partir de informes públicos de HackerOne, con cada caso dividido en técnica de búsqueda, detalle técnico y patrón de código vulnerable; cubre fallos de lógica de negocio en Android (bypass de 2FA, escalada de privilegios), componentes expuestos, almacenamiento y API, además de bugs de URL scheme, Deep Link CSRF, WebView y protección de datos en iOS; solo Markdown, sin scripts ni herramientas; el autor advierte que parte de los casos fueron reconstruidos por IA a partir de títulos, blogs y fuentes multilingües, no del informe original**
+
+> ![](https://img.shields.io/badge/MainLanguage-Markdown-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/s7safe/android-h1?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/s7safe/android-h1.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/s7safe/android-h1?style=for-the-badge)
 
 ### Kits de seguridad para flujos de trabajo de agentes
 *Herramientas unificadas que equipan a los agentes para el trabajo de seguridad profesional.*
