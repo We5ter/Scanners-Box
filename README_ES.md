@@ -232,6 +232,10 @@
 
 > ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/Tencent/AICGSecEval?style=for-the-badge) ![GitHub stars](https://img.shields.io/github/stars/Tencent/AICGSecEval.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/Tencent/AICGSecEval?style=for-the-badge)
 
+- https://github.com/1Password/SCAM - **SCAM (Security Comprehension Awareness Measure) — benchmark de seguridad de agentes de código abierto de 1Password que introduce a los agentes de IA en 30 tareas laborales simuladas de varios turnos y 9 categorías de amenazas, con correo electrónico, bóveda de credenciales y herramientas web en sandbox; puntúa la detección proactiva de amenazas y el comportamiento seguro mediante checkpoints ponderados, e incluye una skill de concienciación sobre seguridad en texto plano, una clasificación pública y resultados sin procesar**
+
+> ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/1Password/SCAM?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/1Password/SCAM.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/1Password/SCAM?style=for-the-badge)
+
 ### Estándares de verificación de seguridad para IA
 *Estándares verificables y listas de verificación que definen una seguridad de IA comprobable.*
 
