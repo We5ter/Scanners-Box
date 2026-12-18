@@ -244,6 +244,10 @@ English | [简体中文](./README_CN.md) | [Español](./README_ES.md)
 
 > ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/Tencent/AICGSecEval?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/Tencent/AICGSecEval.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/Tencent/AICGSecEval?style=for-the-badge)
 
+- https://github.com/1Password/SCAM - **SCAM (Security Comprehension Awareness Measure) — open-source agent security benchmark from 1Password that drops AI agents into 30 simulated multi-turn workplace tasks across 9 threat categories, with sandboxed email, credential vault and web tools; scores proactive threat recognition and safe behavior through weighted checkpoints, and ships a plain-text security-awareness skill with a public leaderboard and raw results**
+
+> ![](https://img.shields.io/badge/MainLanguage-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/1Password/SCAM?style=for-the-badge)  ![GitHub stars](https://img.shields.io/github/stars/1Password/SCAM.svg?style=for-the-badge)  ![GitHub](https://img.shields.io/github/license/1Password/SCAM?style=for-the-badge)
+
 
 ### AI Security Verification Standards
 *Testable standards and checklists that define verifiable AI security.*

@@ -243,6 +243,10 @@
 
 > ![](https://img.shields.io/badge/主语言-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/Tencent/AICGSecEval?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/Tencent/AICGSecEval.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/Tencent/AICGSecEval?style=for-the-badge&label=开源协议)
 
+- https://github.com/1Password/SCAM - **SCAM（Security Comprehension Awareness Measure）——1Password 开源的 Agent 安全评测基准：将 AI Agent 放进 30 个模拟多轮职场任务、覆盖 9 类威胁，配备沙箱化的邮箱、凭证保险库与网页工具；通过加权 checkpoint 评估 Agent 在正常工作中主动识别威胁与安全行动的能力，附带一份纯文本 security-awareness 技能，并公开排行榜与原始评测结果**
+
+> ![](https://img.shields.io/badge/主语言-Python-blue?style=for-the-badge)  ![GitHub last commit](https://img.shields.io/github/last-commit/1Password/SCAM?style=for-the-badge&label=上次提交)  ![GitHub stars](https://img.shields.io/github/stars/1Password/SCAM.svg?style=for-the-badge&label=star数量)  ![GitHub](https://img.shields.io/github/license/1Password/SCAM?style=for-the-badge&label=开源协议)
+
 
 ### AI安全验证标准与规范
 *可测试、可验证的 AI 安全要求与清单。*
